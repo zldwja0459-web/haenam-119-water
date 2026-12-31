@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#102f46"><meta name="description" content="해남소방서 소방용수시설 통합관리"><title>해남소방서 소방용수 통합관리</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="stylesheet" href="./style.css"></head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+ <div class="brand"><div class="brand-mark"><span>119</span><i></i></div><div><b>해남소방서</b><small>소방용수 통합관리</small></div></div>
+ <div class="nav-label">업무 관리</div>
+ <nav id="nav">
+ <button data-page="dashboard" class="nav active"><span class="nav-icon">▦</span> 종합현황</button>
+ <button data-page="facilities" class="nav"><span class="nav-icon">▤</span> 시설대장</button>
+ <button data-page="inspections" class="nav"><span class="nav-icon">✓</span> 점검관리</button>
+ <button data-page="repairs" class="nav"><span class="nav-icon">⚒</span> 고장·보수</button>
+ <button data-page="map" class="nav"><span class="nav-icon">⌖</span> 위치현황</button>
+ <button data-page="reports" class="nav"><span class="nav-icon">▥</span> 통계·자료검증</button>
+ </nav>
+ <div class="nav-label">시스템</div>
+ <nav><button data-page="data" class="nav"><span class="nav-icon">⇅</span> 일괄등록·백업</button></nav>
+ <div class="sidebar-foot"><div class="foot-avatar">水</div><div><strong>대응구조과</strong><small>소방용수 담당</small></div><span class="online-indicator" title="이 기기 저장"></span></div>
+</aside>
+<div class="workspace">
+<header class="topbar"><div class="mobile-brand">119 <b>소방용수</b></div><div class="breadcrumb">대응구조과 <span> / </span><b id="crumb">종합현황</b></div><div class="top-actions"><span class="local-pill"><i></i> 기기 내 저장</span><button id="headerImport" class="btn primary">엑셀 불러오기</button></div></header>
+<main><div id="notice" class="notice"></div><div id="app"></div><footer>해남소방서 대응구조과 · 소방용수 통합관리 V1.2</footer></main>
+</div></div>
+<nav class="bottom-nav"><button data-page="dashboard">⌂<span>홈</span></button><button data-page="facilities">▤<span>시설목록</span></button><button data-page="map">⌖<span>지도</span></button><button data-page="inspections">✓<span>점검현황</span></button><button data-page="reports">▥<span>통계</span></button><button data-page="owners">♟<span>담당자</span></button></nav>
+<dialog id="modal"><div class="modal-wrap"><header class="modal-head"><div><h2 id="modalTitle"></h2><p id="modalSub"></p></div><button id="closeModal" class="close" aria-label="닫기">×</button></header><div id="modalBody"></div></div></dialog>
+<div id="toast" role="status"></div>
+<input hidden type="file" id="xlsxFile" accept=".xlsx"><input hidden type="file" id="jsonFile" accept=".json">
+<script src="./xlsx.js"></script><script src="./app.js"></script>
+</body></html>
