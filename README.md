@@ -1,1 +1,7 @@
-V1.3: 기존 저장소에 index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png 업로드. 이미지와 앱 스크립트는 HTML에 내장. 기존 로컬 저장 키 유지. 업데이트 전 백업 권장. 실제 아이폰 및 GitHub 배포 테스트 미실시.
+# V1.4 설치
+1. Firebase 별도 프로젝트 생성, 웹 앱 등록, 이메일/비밀번호 인증 활성화, Firestore 생성.
+2. firebase-config.js에 웹 앱 설정 입력. Firestore Rules 탭에 firestore.rules 전체 붙여넣고 게시.
+3. GitHub Pages 기존 파일 교체. 실제 시설/직원 자료를 공개 저장소에 올리지 말 것. 기관 보안 승인 후 운영.
+4. 가입 후 이메일 인증, 로그인, 성명/소속 입력. Firebase 콘솔 Firestore members에서 본인 UID 문서의 approved=true, role=admin으로 수동 변경. 다른 회원은 앱 계정 메뉴에서 승인.
+5. 관리자 엑셀 재등록(기존 기기 데이터는 자동 이전하지 않음). 서버 저장 완료 알림 확인. 직원은 조회 및 점검 제출, 관리자가 계정 메뉴에서 반영. 기존 좌표 화면은 변경하지 않음.
+6. 서버 연결 필요. 오프라인 로그인/자료 조회 미지원. 회원 삭제는 접근 권한만 삭제하며 Authentication 계정 삭제는 콘솔에서 수행. 저장 세대 문서는 자동 삭제하지 않으므로 운영 시 정리 정책 필요.
